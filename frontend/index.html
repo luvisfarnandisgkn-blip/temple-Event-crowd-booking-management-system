@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shri Krishna Temple | Darshan Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home"><span>&#x0950;</span> Shri Krishna Temple</a>
+    <button class="menu" aria-label="Open menu">&#9776;</button>
+    <nav><a href="#home">Home</a><a href="#information">Event Information</a><a href="#sessions">Sessions</a><a href="#book" class="nav-cta">Book Now</a><a href="#bookings">My Bookings</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div><p class="eyebrow">Udupi, Karnataka &middot; Est. 13th century</p><h1>Darshan, with <em>peace of mind.</em></h1><p class="hero-copy">Reserve your preferred darshan session and help us keep every visit calm, orderly and memorable.</p><div class="actions"><a class="button primary" href="#sessions">Explore sessions</a><a class="button secondary" href="#information">Plan your visit</a></div><div class="hero-stats"><div><strong>05:00 AM</strong><span>Temple opens daily</span></div><div><strong>5 sessions</strong><span>Available to reserve</span></div></div></div>
+      <div class="hero-card"><p>Today at the temple</p><h2>Welcome, devotee</h2><div class="card-line"><span>Opening hours</span><b>05:00 AM &ndash; 09:00 PM</b></div><div class="card-line"><span>Arrival time</span><b>15 min early</b></div><div class="card-line"><span>Dress code</span><b>Traditional &amp; modest</b></div><a href="#book" class="text-link">Make a reservation &rarr;</a></div>
+    </section>
+    <section id="information" class="info section"><div class="section-heading"><p class="eyebrow">A thoughtful visit</p><h2>Everything you need to know</h2></div><div class="info-grid"><article><span class="icon">&#8986;</span><h3>Timings</h3><p>Daily darshan is open from 5:00 AM to 9:00 PM. Sessions are scheduled to avoid long queues.</p></article><article><span class="icon">&#8962;</span><h3>Before you arrive</h3><p>Bring a valid photo ID. Please arrive 15 minutes before your session and follow temple customs.</p></article><article><span class="icon">&#9855;</span><h3>Special assistance</h3><p>Add mobility, senior-citizen or other requirements to your booking so our team can assist you.</p></article></div></section>
+    <section id="sessions" class="section sessions"><div class="section-heading split"><div><p class="eyebrow">Plan your darshan</p><h2>Available sessions</h2></div><label class="date-filter">Choose date <input id="sessionDate" type="date" value="2026-08-25"></label></div><div id="sessionsList" class="session-grid"><div class="loader">Loading sessions&hellip;</div></div></section>
+    <section id="book" class="section booking"><div class="section-heading"><p class="eyebrow">Reserve your place</p><h2>Book a darshan session</h2><p>Select a session above, then complete your details below.</p></div><form id="bookingForm" novalidate><div class="selected-session" id="selectedSession">No session selected. <a href="#sessions">Choose a session</a>.</div><input id="editingId" type="hidden"><div class="form-grid"><label>Visitor name *<input name="visitorName" required maxlength="60" placeholder="Your full name"><small></small></label><label>Email address *<input name="email" type="email" required placeholder="you@example.com"><small></small></label><label>Indian mobile number *<input name="phone" required inputmode="numeric" maxlength="10" placeholder="9876543210"><small></small></label><label>Number of visitors *<input name="numberOfVisitors" type="number" min="1" required value="1"><small></small></label><label>Selected date *<input id="bookingDate" name="date" type="date" required readonly><small></small></label><label>Selected session *<select id="bookingSession" name="sessionId" required><option value="">Select a session</option></select><small></small></label><label class="wide">Address <input name="address" placeholder="Optional"></label><label class="wide">Special requirements <textarea name="specialRequirements" rows="3" placeholder="Optional &mdash; accessibility, senior citizen assistance, etc."></textarea></label></div><div class="form-footer"><p id="formHelp">Fields marked * are required.</p><button class="button primary" type="submit">Confirm booking</button></div></form></section>
+    <section id="bookings" class="section my-bookings"><div class="section-heading"><p class="eyebrow">Manage your visit</p><h2>My bookings</h2></div><div class="toolbar"><input id="bookingSearch" aria-label="Search bookings" placeholder="Search by ID, name or phone"><select id="bookingStatus"><option value="">All statuses</option><option>CONFIRMED</option><option>CANCELLED</option><option>COMPLETED</option></select><input id="bookingDateFilter" type="date" aria-label="Filter by date"></div><div class="table-wrap"><table><thead><tr><th>Booking ID</th><th>Visitor</th><th>Date &amp; session</th><th>Visitors</th><th>Status</th><th>Actions</th></tr></thead><tbody id="bookingsList"><tr><td colspan="6" class="empty">Your bookings will appear here.</td></tr></tbody></table></div></section>
+  </main>
+  <footer id="contact"><div class="brand"><span>&#x0950;</span> Shri Krishna Temple</div><div><b>Visit us</b><p>Udupi, Karnataka, India<br>+91 820 252 1234</p></div><div><b>Booking help</b><p>bookings@shrikrishnatemple.org<br>Daily, 8:00 AM &ndash; 6:00 PM</p></div><p class="copyright">&copy; 2026 Shri Krishna Temple</p></footer>
+  <div id="toast" role="status"></div>
+  <dialog id="detailsModal"><button class="close" aria-label="Close">&times;</button><div id="detailsContent"></div></dialog>
+  <div id="confirmation" class="modal-overlay" hidden><div class="confirmation-box"><span class="success-mark">&#10003;</span><p class="eyebrow">Reservation complete</p><h2>Booking confirmed!</h2><div id="confirmationContent"></div><div class="actions"><button class="button secondary" onclick="window.print()">Print confirmation</button><button class="button primary" id="closeConfirmation">Done</button></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
